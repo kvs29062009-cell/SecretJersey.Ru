@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
 
   const cartItemsContainer = document.getElementById("cart-items");
@@ -7,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const totalPriceEl = document.getElementById("total-price");
 
   const DELIVERY_PRICE = 600;
-  const PROMO_CODE = "UCL2026";
+  const PROMO_CODE = "OBSIS";
   const PROMO_DISCOUNT = 0.20;
 
   // 👉 читаем промокод при загрузке
